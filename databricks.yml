@@ -1,12 +1,12 @@
 bundle:
-  name: asda_data_export
+  name: data_export
 
 resources:
   apps:
-    asda_data_export_app:
-      name: "asda-data-export"
+    data_export_app:
+      name: "data-export"
       source_code_path: .
-      description: "ASDA Data Export - NextJS app serving data from Lakebase"
+      description: "Data Export - NextJS app serving data from Lakebase"
 
 targets:
   dev:

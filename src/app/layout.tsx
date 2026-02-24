@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ASDA Data Export",
+  title: "Data Export",
   description: "Explore and export data from Databricks Lakebase",
 };
 

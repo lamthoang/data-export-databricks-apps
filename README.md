@@ -1,4 +1,4 @@
-# ASDA Data Export
+# Data Export
 
 > **Proof of Concept** -- This application is provided as a proof of concept only and is **not intended for production use**. Customers are solely responsible for productionizing, securing, and authenticating any deployment derived from this project. See [Disclaimer](#disclaimer) for details.
 
@@ -10,7 +10,7 @@ A Next.js app for browsing, filtering, and exporting data from Databricks Lakeba
 - **Paginated Display** -- Server-side pagination via the Lakebase Data API
 - **CSV Export** -- Fast export via direct Postgres `COPY TO STDOUT`
 - **Genie AI/BI** -- Ask natural language questions about your tables
-- **Dark Mode** -- Toggle with ASDA brand green accent
+- **Dark Mode** -- Toggle between light and dark themes
 
 ## Quick Start
 
@@ -38,15 +38,15 @@ pg_sslmode: "require"
 genie_space_id: "<space_id>"
 
 # App and bundle names
-app_name: "asda-data-export"
-bundle_name: "asda_data_export"
+app_name: "data-export"
+bundle_name: "data_export"
 ```
 
 ### 2. Deploy
 
 ```bash
 databricks bundle deploy
-databricks apps restart asda-data-export
+databricks apps restart data-export
 ```
 
 That's it. The app reads `config.yml` at runtime.

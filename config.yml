@@ -9,17 +9,17 @@
 # The REST endpoint for your Lakebase project.
 # Find it in: Lakebase App > your project > Data API > API URL
 # Append the database name at the end.
-lakebase_api_url: ""
+lakebase_api_url: "https://ep-mute-heart-d2e0q8by.database.us-east-1.cloud.databricks.com/api/2.0/workspace/1463236065261156/rest/asda_demo_db"
 
 # Schema containing your tables (exposed via the Data API).
-lakebase_schema: "defult"
+lakebase_schema: "default"
 
 # ── Direct Postgres (for fast CSV export) ────────────────
 # The Lakebase endpoint hostname (same host as the API URL).
-pg_host: ""
+pg_host: "ep-mute-heart-d2e0q8by.database.us-east-1.cloud.databricks.com"
 
 # The Postgres database name.
-pg_database: ""
+pg_database: "asda_demo_db"
 
 # SSL mode (require | disable).
 pg_sslmode: "require"
@@ -28,11 +28,11 @@ pg_sslmode: "require"
 # The Genie space ID for natural language queries.
 # Find it in the Genie room URL: /genie/rooms/<space_id>
 # Leave empty to disable Genie.
-genie_space_id: ""
+genie_space_id: "01f10dae9ac719a58a6764268c9d7dec"
 
 # ── Databricks App ───────────────────────────────────────
 # App name used for `databricks bundle deploy`.
-app_name: ""
+app_name: "asda-data-export"
 
 # Bundle name.
-bundle_name: ""
+bundle_name: "asda_data_export"
