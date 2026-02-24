@@ -1,0 +1,17 @@
+bundle:
+  name: asda_data_export
+
+resources:
+  apps:
+    asda_data_export_app:
+      name: "asda-data-export"
+      source_code_path: .
+      description: "ASDA Data Export - NextJS app serving data from Lakebase"
+
+targets:
+  dev:
+    mode: development
+    default: true
+
+  prod:
+    mode: production

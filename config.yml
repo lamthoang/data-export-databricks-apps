@@ -1,0 +1,38 @@
+# ─────────────────────────────────────────────────────────
+# ASDA Data Export – Configuration
+# ─────────────────────────────────────────────────────────
+# Edit this file, then run `databricks bundle deploy` to deploy.
+# For local dev, values are copied to .env.local by `npm run gen-env`.
+# ─────────────────────────────────────────────────────────
+
+# ── Lakebase Data API ────────────────────────────────────
+# The REST endpoint for your Lakebase project.
+# Find it in: Lakebase App > your project > Data API > API URL
+# Append the database name at the end.
+lakebase_api_url: ""
+
+# Schema containing your tables (exposed via the Data API).
+lakebase_schema: "defult"
+
+# ── Direct Postgres (for fast CSV export) ────────────────
+# The Lakebase endpoint hostname (same host as the API URL).
+pg_host: ""
+
+# The Postgres database name.
+pg_database: ""
+
+# SSL mode (require | disable).
+pg_sslmode: "require"
+
+# ── Genie AI/BI ──────────────────────────────────────────
+# The Genie space ID for natural language queries.
+# Find it in the Genie room URL: /genie/rooms/<space_id>
+# Leave empty to disable Genie.
+genie_space_id: ""
+
+# ── Databricks App ───────────────────────────────────────
+# App name used for `databricks bundle deploy`.
+app_name: ""
+
+# Bundle name.
+bundle_name: ""
